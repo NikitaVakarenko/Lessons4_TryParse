@@ -1,4 +1,4 @@
-#C# Lessons4:TryParse
+C# Lessons4:TryParse
 
 
 This repository contains a simple C# console application that demonstrates various methods for parsing strings into numerical data types. The primary focus is on the difference between `Parse` and `TryParse` methods for robust error handling.
